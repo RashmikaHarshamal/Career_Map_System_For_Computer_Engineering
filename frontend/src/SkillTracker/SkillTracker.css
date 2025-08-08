@@ -1,0 +1,83 @@
+.skill-tracker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  padding: 20px;
+  padding-bottom: 70px;
+  border-radius: 0.75rem;
+  background: rgb(236, 240, 236);
+  font-family: "Segoe UI", sans-serif;
+  width: 1200px;
+  margin: auto;
+  margin-top: 5.5rem;
+  margin-left: 9rem;
+  margin-right: 5rem;
+  margin-bottom: 2rem;
+}
+
+.skill-tracker-image img {
+  width: 350px;
+  border-radius: 50% 0 0 50%;
+  object-fit: cover;
+}
+
+.skill-tracker-content {
+  max-width: 500px;
+}
+
+.tag {
+  background: #e6f4ea;
+  color: #23A300;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.skill-tracker-content h2 {
+  margin-top: 10px;
+  font-size: 1.8rem;
+  line-height: 1.3;
+}
+
+.highlight-success {
+  color: #23A300;
+}
+
+.highlight-title {
+  color: #23A300;
+  font-weight: bold;
+}
+
+.description {
+  margin-top: 10px;
+  color: #555;
+  font-size: 1rem;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.feature-card {
+  border: 2px solid #a5d6a7;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.feature-card:hover {
+  background: #e8f5e9;
+}
+
+.feature-card .icon {
+  font-size: 1.5rem;
+  display: block;
+  margin-bottom: 5px;
+}

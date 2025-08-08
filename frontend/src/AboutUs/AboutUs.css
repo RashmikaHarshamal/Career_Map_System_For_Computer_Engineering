@@ -1,0 +1,105 @@
+.about-us {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #e8efe8;
+  width: 1300px;
+  margin-left: 5.5rem;
+  margin-top: 5.2rem;
+  margin-bottom: 2rem;
+}
+
+.section-header .tag {
+  display: inline-block;
+  background-color: #c8e6c9;
+  color: #2e7d32;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.section-header h1 {
+  font-size: 2.5rem;
+  margin: 10px 0;
+  color: #000;
+}
+
+.section-header .highlight {
+  color: #4caf50;
+}
+
+.description {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.testimonial-swiper-wrapper {
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+.testimonial-swiper {
+  width: 100%;
+}
+
+.testimonial-card {
+  background: #fff;
+  border: 2px solid #4caf50;
+  border-radius: 10px;
+  padding: 25px;
+  margin-left: 5.5rem;
+  width: 70%;
+  text-align: left;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.quote-icon {
+  font-size: 2rem;
+  color: #4caf50;
+  position: absolute;
+  top: 15px;
+  left: 15px;
+}
+
+.quote {
+  font-weight: 500;
+  margin-top: 30px;
+  font-size: 1rem;
+  color: #444;
+}
+
+.author {
+  font-weight: bold;
+  color: #388e3c;
+  margin-top: 20px;
+}
+
+.author-title {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Fixed pagination under the entire swiper */
+.fixed-swiper-pagination {
+  margin-top: 20px;
+  text-align: center;
+  position: relative !important;
+  bottom: auto !important;
+}
+
+.fixed-swiper-pagination .swiper-pagination-bullet {
+  background-color: #ddd;
+  opacity: 1;
+  margin: 0 5px;
+  transition: background-color 0.3s;
+}
+
+.fixed-swiper-pagination .swiper-pagination-bullet-active {
+  background-color: #4caf50;
+}
